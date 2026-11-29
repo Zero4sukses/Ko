@@ -32648,18 +32648,13 @@ http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
 https://zweiapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-logo="https://iili.io/KxLFPLJ.md.png" group-title="EVENT 029/NOVEMBER/2026",001 TRAKTIR KOPI
 https://drive.google.com/uc?export=download&id=1GXT2ntc4zPZPQtiotFTTvhkwrdHVrQMy&usp
-#EXTINF:-1 tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="EVENT 029/NOVEMBER/2026",21:05 WIB Sunderland vs Tottenham Hotspur
-https://play.aarray.cn/rrty/hd-zh-1-4558549_gqzm.m3u8?auth_key=1795964196-0-0-94ff3197a236ecf8a39f2f5cca39bdb1
-#EXTINF:-1 tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="EVENT 029/NOVEMBER/2026",21:05 WIB Sunderland vs Tottenham Hotspur
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
-#EXTINF:-1 tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="EVENT 029/NOVEMBER/2026",21:05 WIB Fulham vs AFC Bournemouth
-https://play.aarray.cn/rrty/hd-zh-1-4558824_gqzm.m3u8?auth_key=1795964154-0-0-250732a14cd51cb1117b91d10b753edd
-#EXTINF:-1 tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="EVENT 029/NOVEMBER/2026",21:05 WIB Crystal Palace vs Hull City
-https://play.aarray.cn/rrty/hd-zh-1-4558532_gqzm.m3u8?auth_key=1795964366-0-0-f44ae30813a6d44c6ddada46fc66adb4
-#EXTINF:-1 tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="EVENT 029/NOVEMBER/2026",21:05 WIB Brighton & Hove Albion vs Newcastle United
-https://play.aarray.cn/rrty/hd-zh-1-4558530_gqzm.m3u8?auth_key=1795964121-0-0-d5c8634c59b366efddb060872ed9e321
+#EXTINF:-1 tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="EVENT 029/NOVEMBER/2026",23:30 WIB Arsenal vs Manchester City
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+http://193.47.62.50/hls/AKKKS.m3u8
+#EXTINF:-1 tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="EVENT 029/NOVEMBER/2026",23:30 WIB Arsenal vs Manchester City
+https://play.aarray.cn/rrty/hd-zh-1-4558528_gqzm.m3u8?auth_key=1795973138-0-0-d5783bb5773f606e41bee36e924b5886&token=b7e004536674b9e1&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="EVENT 029/NOVEMBER/2026",23:30 WIB Arsenal vs Manchester City
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
