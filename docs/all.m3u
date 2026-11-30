@@ -7961,10 +7961,10 @@ https://stream.radiojar.com/fnex9bkswk8uv
 https://stream.radiojar.com/yg8ne2v80k8uv
 #EXTINF:-1 tvg-logo="https://cdn6.aptoide.com/imgs/6/c/e/6ce08d99cf108744c63e6ba72aa941a3_icon.png" group-title="Internet Radio",Hard Rock FM Bali
 https://stream.radiojar.com/9k28wsbu5k8uv
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/pYqd9Cz/free.png" group-title="GRATIS🆓",PLAYLIST INI GRATIS 🖖🏻
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/pYqd9Cz/free.png" group-title="GRATIS🆓",GRATIS 🖖🏻
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://da.gd/nosig
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/pYqd9Cz/free.png" group-title="GRATIS🆓",Traktir da.gd/gorengan `THANKS` 🖖🏻
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/pYqd9Cz/free.png" group-title="GRATIS🆓",THANKS` 🖖🏻
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://da.gd/trmks
 #EXTINF:-1 tvg-id="97078" tvg-logo="https://i.ibb.co.com/Tqw1DV9f/livevnt.png" group-title="EVENT",EVENT 1
@@ -8021,13 +8021,13 @@ https://webtvstream.bhtelecom.ba/hls14/arena_tenis.mpd?n=browsernull-cdn.sam.net
 https://ottlive.dishhome.com.np/protected/vVnVkZ4Bnu3lGwDQJxH-/dash/manifest.mpd
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/svK2qmG5/genericsports.png" group-title="SPORTS",Action Sports 2 🇳🇵
 https://ottlive.dishhome.com.np/protected/BlnekZ4Bnu3lGwDQwBL2/dash/manifest.mpd
-#EXTINF:-1 tvg-id="Arenasport7.ba" tvg-logo="https://i.ibb.co.com/dJ8M6jj/a7.png" group-title="Bosnia and Herzegovina;SPORTS;FOOTBALL",ARENA SPORT 7 🇧🇦
+#EXTINF:-1 tvg-id="Arenasport7.ba" tvg-logo="https://i.ibb.co.com/dJ8M6jj/a7.png" group-title="Bosnia and Herzegovina;SPORTS",ARENA SPORT 7 🇧🇦
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://webtvstream.bhtelecom.ba/hls10/arena7.mpd?n=browsernull-cdn.sam.net
-#EXTINF:-1 tvg-id="ArenaSport4Premium.ba" tvg-logo="https://i.ibb.co.com/VpY4kD2s/arena4prm.png" group-title="Bosnia and Herzegovina;SPORTS;FOOTBALL",ARENA SPORT 4 PREMIUM 🇧🇦
+#EXTINF:-1 tvg-id="ArenaSport4Premium.ba" tvg-logo="https://i.ibb.co.com/VpY4kD2s/arena4prm.png" group-title="Bosnia and Herzegovina;SPORTS",ARENA SPORT 4 PREMIUM 🇧🇦
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://webtvstream.bhtelecom.ba/hls15/as_premium4.mpd?n=browsernull-cdn.sam.net
-#EXTINF:-1 tvg-id="ArenaSport5Premium.ba" tvg-logo="https://i.ibb.co.com/204gLGrB/arena5prm.png" group-title="Bosnia and Herzegovina;SPORTS;FOOTBALL",ARENA SPORT 5 PREMIUM 🇧🇦
+#EXTINF:-1 tvg-id="ArenaSport5Premium.ba" tvg-logo="https://i.ibb.co.com/204gLGrB/arena5prm.png" group-title="Bosnia and Herzegovina;SPORTS",ARENA SPORT 5 PREMIUM 🇧🇦
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://webtvstream.bhtelecom.ba/hls15/as_premium5.mpd?n=browsernull-cdn.sam.net
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/svK2qmG5/genericsports.png" group-title="SPORTS",Bek TV Sports
@@ -8039,13 +8039,13 @@ https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/X3sY7K1/blrs5int.png" group-title="SPORTS",Belarus 5 int 🇧🇾
 #EXTVLCOPT:http-user-agent=VLC/3.2.21 LibVLC/3.2.21
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5int/playlist.m3u8
-#EXTINF:-1 tvg-id="beINSPORTSHD.sg" tvg-logo="https://i.ibb.co.com/d75VShH/daznxbein1.png" group-title="Singapore;SPORTS;FOOTBALL",beIN Sports 1 🇦🇺
+#EXTINF:-1 tvg-id="beINSPORTSHD.sg" tvg-logo="https://i.ibb.co.com/d75VShH/daznxbein1.png" group-title="Singapore;SPORTS",beIN Sports 1 🇦🇺
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/syd-nitro/live/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-#EXTINF:-1 tvg-id="beINSPORTS2HD.sg" tvg-logo="https://i.ibb.co.com/1XzfTtD/daznxbein2.png" group-title="Singapore;SPORTS;FOOTBALL",beIN Sports 2 🇦🇺
+#EXTINF:-1 tvg-id="beINSPORTS2HD.sg" tvg-logo="https://i.ibb.co.com/1XzfTtD/daznxbein2.png" group-title="Singapore;SPORTS",beIN Sports 2 🇦🇺
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/syd-nitro/live/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-#EXTINF:-1 tvg-id="beINSPORTS3HD.sg" tvg-logo="https://i.ibb.co.com/qd5PzZV/daznxbein3.png" group-title="Singapore;SPORTS;FOOTBALL",beIN Sports 3 🇦🇺
+#EXTINF:-1 tvg-id="beINSPORTS3HD.sg" tvg-logo="https://i.ibb.co.com/qd5PzZV/daznxbein3.png" group-title="Singapore;SPORTS",beIN Sports 3 🇦🇺
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/syd-nitro/live/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/jJPrP6c/beinsp.png" group-title="SPORTS",BeIN sports 🇨🇦
@@ -8082,10 +8082,10 @@ https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/dmPx3p6/cbssports.png" group-title="SPORTS",CBS SPORTS 🇺🇸
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/vnmislzcdc/out/v1/d5fe1b24651241b78473e1424b536edf/cenc.mpd
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qmn49tP/cbsgolajo.png" group-title="SPORTS;FOOTBALL",CBS SPORT GOLAZO 🇺🇸
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qmn49tP/cbsgolajo.png" group-title="SPORTS",CBS SPORT GOLAZO 🇺🇸
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qmn49tP/cbsgolajo.png" group-title="SPORTS;FOOTBALL",CBS SPORT GOLAZO 🇺🇸
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qmn49tP/cbsgolajo.png" group-title="SPORTS",CBS SPORT GOLAZO 🇺🇸
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://a166aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
 #EXTINF:-1 tvg-id="TsportHD.cz" tvg-logo="https://i.ibb.co.com/vL0VSmb/ctsport.png" group-title="Czech Republic;SPORTS",ČT Sport 🇸🇰
@@ -8218,12 +8218,12 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1
 #EXTINF:-1 tvg-id="FoxSports1HDTV" tvg-logo="https://i.ibb.co.com/JWYjRrF/fs1.png" group-title="SPORTS",FS1 🇺🇸
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cizlveblk4/out/v1/e5c36c41621e4384b80427d87199433a/cenc.mpd
-#EXTINF:-1 tvg-id="FoxSports2HDTV" tvg-logo="https://i.ibb.co.com/pwRPZLw/fs2.png" group-title="SPORTS;FOOTBALL",FS2 🇺🇸
+#EXTINF:-1 tvg-id="FoxSports2HDTV" tvg-logo="https://i.ibb.co.com/pwRPZLw/fs2.png" group-title="SPORTS",FS2 🇺🇸
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/JWYjRrF/fs1.png" group-title="SPORTS",FOX `FHD60 🇺🇸
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/zpfs5hlgya/out/v1/84b1d591a23640178a8e8aa43c6e59a7/cenc.mpd
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7Md2qy9/fubosp.png" group-title="SPORTS;FOOTBALL",FUBO SPORTS 1
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7Md2qy9/fubosp.png" group-title="SPORTS",FUBO SPORTS 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3b7qwiqzk3/out/v1/9f14895badca43e6a716db021dcd0c31/cenc.mpd
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/7Md2qy9/fubosp.png" group-title="SPORTS",FUBO SPORTS 2
@@ -8240,7 +8240,7 @@ https://dash2.antik.sk/stream/nvidia_joj_sport/playlist_cenc.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://webtv.sk/tv/
 https://dash3.antik.sk/stream/nvidia_joj_sport_2/playlist_cenc.mpd
-#EXTINF:-1 tvg-id="ArenaSport1HD.sk" tvg-logo="https://i.ibb.co.com/h2bcqhS/arenasp1sk.png" group-title="Slovakia;SPORTS;FOOTBALL",Kanal 1 Sport 🇸🇰
+#EXTINF:-1 tvg-id="ArenaSport1HD.sk" tvg-logo="https://i.ibb.co.com/h2bcqhS/arenasp1sk.png" group-title="Slovakia;SPORTS",Kanal 1 Sport 🇸🇰
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://webtv.sk/tv/
 https://dash3.antik.sk/stream/hisi_arena_sport1/playlist_cbcs.mpd
@@ -8256,7 +8256,7 @@ https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/index.m3u8
 https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/index.m3u8
 #EXTINF:-1 tvg-id="LALIGATVHYPERMOTION" tvg-logo="https://i.ibb.co.com/VMRvMyS/laligatvhyperm.png" group-title="SPORTS",LaLiga TV HYPERMOTION 🇪🇸
 https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
-#EXTINF:-1 tvg-id=".ru" tvg-logo="https://i.ibb.co.com/580BTxg/matchru.png" group-title="Russia;SPORTS;FOOTBALL",MATCH! 🇷🇺
+#EXTINF:-1 tvg-id=".ru" tvg-logo="https://i.ibb.co.com/580BTxg/matchru.png" group-title="Russia;SPORTS",MATCH! 🇷🇺
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://video.beeline.tv/live/d/channel317.isml/manifest-stb.mpd
 #EXTINF:-1 tvg-id=".ru" tvg-logo="https://i.ibb.co.com/FsfgCJG/matcharena.png" group-title="Russia;SPORTS",MATCH! ARENA 🇷🇺
@@ -8268,16 +8268,16 @@ https://video.beeline.tv/live/d/channel377.isml/manifest-stb.mpd
 #EXTINF:-1 tvg-id=".ru" tvg-logo="." group-title="Russia;SPORTS",MATCH! IGRA 🇷🇺
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://video.beeline.tv/live/d/channel510.isml/manifest-stb.mpd
-#EXTINF:-1 tvg-id="1.ru" tvg-logo="https://i.ibb.co.com/TLDsrbz/matchf1.png" group-title="Russia;SPORTS;FOOTBALL",MATCH! FOOTBALL 1 🇷🇺
+#EXTINF:-1 tvg-id="1.ru" tvg-logo="https://i.ibb.co.com/TLDsrbz/matchf1.png" group-title="Russia;SPORTS",MATCH! FOOTBALL 1 🇷🇺
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://video.beeline.tv/live/d/channel319.isml/manifest-stb.mpd
-#EXTINF:-1 tvg-id="2.ru" tvg-logo="https://i.ibb.co.com/nQZWJ34/matchf2.png" group-title="Russia;SPORTS;FOOTBALL",MATCH! FOOTBALL 2 🇷🇺
+#EXTINF:-1 tvg-id="2.ru" tvg-logo="https://i.ibb.co.com/nQZWJ34/matchf2.png" group-title="Russia;SPORTS",MATCH! FOOTBALL 2 🇷🇺
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://video.beeline.tv/live/d/channel320.isml/manifest-stb.mpd
-#EXTINF:-1 tvg-id="3.ru" tvg-logo="https://i.ibb.co.com/rFx8z4t/matchf3.png" group-title="Russia;SPORTS;FOOTBALL",MATCH! FOOTBALL 3 🇷🇺
+#EXTINF:-1 tvg-id="3.ru" tvg-logo="https://i.ibb.co.com/rFx8z4t/matchf3.png" group-title="Russia;SPORTS",MATCH! FOOTBALL 3 🇷🇺
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://video.beeline.tv/live/d/channel321.isml/manifest-stb.mpd
-#EXTINF:-1 tvg-id=".ru" tvg-logo="https://i.ibb.co.com/6HMSwdy/matchpremier.png" group-title="Russia;SPORTS;FOOTBALL",MATCH! PREMIERE 🇷🇺
+#EXTINF:-1 tvg-id=".ru" tvg-logo="https://i.ibb.co.com/6HMSwdy/matchpremier.png" group-title="Russia;SPORTS",MATCH! PREMIERE 🇷🇺
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://video.beeline.tv/live/d/channel318.isml/manifest-stb.mpd
 #EXTINF:-1 tvg-id=".ru" tvg-logo="." group-title="Russia;SPORTS",MATCH! STRANA 🇷🇺
@@ -8342,9 +8342,9 @@ https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/phxwb8s3u9/out/v1
 https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/s818vishap/out/v1/7a63dfa162b443ceb195075092adbb21/cenc.mpd
 #EXTINF:-1 tvg-name="PREMIERE8 HD.br" tvg-logo="https://i.ibb.co.com/F0jTVwQ/premierebr.png" group-title="SPORTS",PREMIERE 8 🇧🇷
 https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/wwinlbo2f3/out/v1/3f77baf7841a4fdeb9001961b9541a08/cenc.mpd
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/nLNtj7C/premiersports1.png" group-title="SPORTS;FOOTBALL",Premier Sports 1 🇮🇪
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/nLNtj7C/premiersports1.png" group-title="SPORTS",Premier Sports 1 🇮🇪
 https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/bJRhvCM/premiersports2.png" group-title="SPORTS;FOOTBALL",Premier Sports 2 🇮🇪
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/bJRhvCM/premiersports2.png" group-title="SPORTS",Premier Sports 2 🇮🇪
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/bHkqL9p/rallytv.png" group-title="SPORTS",RALLY TV
 https://dms.redbull.tv/v5/destination/rallytv/07f960dc-fd36-466c-971f-64a597518b83/personal_computer/http/us/en_US/playlist.m3u8
@@ -8358,7 +8358,7 @@ https://dash2.antik.sk/stream/nvidia_rtvs_sport/playlist_cenc.mpd
 https://ac-009.live.p7s1video.net/27a90190/t_009/sat1-de-hd/cenc-default.mpd
 #EXTINF:-1 tvg-id="Sat.1.at" tvg-logo="https://i.ibb.co.com/k9cBqnw/sat1.png" group-title="Austria;SPORTS",Sat.1 🇦🇹
 https://ac-001.live.p7s1video.net/a30b657a/t_001/sat1-at/cenc-default.mpd
-#EXTINF:-1 tvg-id="SetantaSports1.lt" tvg-logo="https://i.ibb.co.com/hyShPmQ/setantasp1.png" group-title="Lithuania;SPORTS;FOOTBALL",SETANTA SPORT 1 🇱🇻
+#EXTINF:-1 tvg-id="SetantaSports1.lt" tvg-logo="https://i.ibb.co.com/hyShPmQ/setantasp1.png" group-title="Lithuania;SPORTS",SETANTA SPORT 1 🇱🇻
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://shortcut-edgeware.helio.lv/__cl/cg:EDW-Production_HTTP/__c/64_HTTP/__op/dash-widevine/__f/manifest.mpd
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/3mrKDXMH/shdsports.png" group-title="SPORTS",SHAHID SPORTS 🌍
@@ -8376,7 +8376,7 @@ https://shahid-sports-5-enc.edgenextcdn.net/out/v1/ae00715d1c2c4432852b44a254c04
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ccupb3gevq/out/v1/d9d54c61efab463981d1a7d04ceeb44c/cenc.mpd
 #EXTINF:-1 tvg-id="Sport1DE.de" tvg-logo="https://i.ibb.co.com/L5Zjq1f/sport1de.png" group-title="Germany;SPORTS",SPORT1 HD 🇩🇪
 https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
-#EXTINF:-1 tvg-id="SporTV.br" tvg-logo="https://i.ibb.co.com/XthghZr/sportv.png" group-title="Brazil;SPORTS;FOOTBALL",SPORTV 🇧🇷
+#EXTINF:-1 tvg-id="SporTV.br" tvg-logo="https://i.ibb.co.com/XthghZr/sportv.png" group-title="Brazil;SPORTS",SPORTV 🇧🇷
 https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd
 #EXTINF:-1 tvg-id="SporTV2.br" tvg-logo="https://i.ibb.co.com/VNdT7qg/sportv2.png" group-title="Brazil;SPORTS",SPORTV2 🇧🇷
 https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd
@@ -32646,19 +32646,8 @@ http://45.145.32.13:20440/zvezdaplus/index.m3u8?token=test
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
 #EXTINF:-1 tvg-id="ZweiMusicTelevision.deSD" tvg-logo="https://i.imgur.com/RbdpCNf.png" group-title="Germany;Music",Zwei Music Television
 https://zweiapp.b-cdn.net/1080p/index.m3u8
-#EXTINF:-1 tvg-logo="https://iili.io/KxLFPLJ.md.png" group-title="EVENT 029/NOVEMBER/2026",001 TRAKTIR KOPI
+#EXTINF:-1 tvg-logo="https://iili.io/KxLFPLJ.md.png" group-title="EVENT 01/DESEMBER/2026",001 TRAKTIR KOPI
 https://drive.google.com/uc?export=download&id=1GXT2ntc4zPZPQtiotFTTvhkwrdHVrQMy&usp
-#EXTINF:-1 tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="EVENT 029/NOVEMBER/2026",23:30 WIB Arsenal vs Manchester City
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-http://193.47.62.50/hls/AKKKS.m3u8
-#EXTINF:-1 tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="EVENT 029/NOVEMBER/2026",23:30 WIB Arsenal vs Manchester City
-https://play.aarray.cn/rrty/hd-zh-1-4558528_gqzm.m3u8?auth_key=1795973138-0-0-d5783bb5773f606e41bee36e924b5886&token=b7e004536674b9e1&device=4&platform=rrty
-#EXTINF:-1 tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="EVENT 029/NOVEMBER/2026",23:30 WIB Arsenal vs Manchester City
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 #EXTINF:-1 tvg-logo="https://iili.io/KfT7PJ2.jpg" group-title="CADANGAN EVENT",PPV 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
 #EXTVLCOPT:http-referrer=https://pulse1.sanseny001.shop/000/
