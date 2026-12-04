@@ -549,7 +549,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1
 
 #EXTINF:-1 group-logo="https://images.emojiterra.com/google/noto-emoji/animated-emoji/1f3ce.gif",
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/1fnKkgw/f1raceinfo.png" group-title="F1 🏎️", 20-22 Nov 🇺🇸 GRAND PRIX 2026
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/1fnKkgw/f1raceinfo.png" group-title="F1 🏎️", 4-6 Dec 🇦🇪 GRAND PRIX 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
@@ -608,7 +608,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/duqbirmk0d/out/v1
 ```````` MotoGP ````````
 #EXTINF:-1 group-logo="https://images.emojiterra.com/google/noto-emoji/unicode-17.0/color/1024px/1f3cd.png",
 
-#EXTINF:-1  tvg-logo="https://i.ibb.co.com/rkNv7dK/motoraceinfo.png" group-title="MotoGP 🏍️", 20-22 Nov 🇵🇹 Grand Prix 2026
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/rkNv7dK/motoraceinfo.png" group-title="MotoGP 🏍️", NEXT SEASON 2027
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e03f302ec4dabcccca82cc9f76731ec9:53ea1027d2bf2893a552cf15bc0366de
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/wjeweupwyc/out/v1/8197c8e055c94a868623653ac55c10bf/cenc.mpd
@@ -647,7 +647,7 @@ https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
 ```````` WSBK ````````
 #EXTINF:-1 group-logo="https://images.emojiterra.com/google/android-11/1024px/1f3cd.png",
 
-#EXTINF:-1 tvg-id="SpoTV 1.id" tvg-logo="https://i.ibb.co.com/h1hp2dj/wesebekraceinfo.png" group-title="WSBK 🏍️", WSBK 2026
+#EXTINF:-1 tvg-id="SpoTV 1.id" tvg-logo="https://i.ibb.co.com/h1hp2dj/wesebekraceinfo.png" group-title="WSBK 🏍️", NEXT SEASON 2027
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ec7ee27d83764e4b845c48cca31c8eef:9c0e4191203fccb0fde34ee29999129e
 https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
@@ -913,7 +913,18 @@ https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/rbem8rorcw/
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://a166aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
 
+#EXTINF:-1 tvg-id="Combate.br" tvg-logo="https://i.ibb.co.com/gWdnCyL/combate.png" group-title="SPORTS🏅" , COMBATE 🇧🇷
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=889b91abb7942cd810c150778d1778b2:e19efedc6f74283919dfc4a8c0728e76
+https://live-pv-ta.amazon.fastly-edge.com/gru-nitro/live/clients/dash/enc/eewnsmfqo7/out/v1/c83232eb75d440beb30d6a1fb6705ace/cenc.mpd
 
+
+#EXTINF:-1 tvg-id="Combate.br" tvg-logo="https://i.ibb.co.com/gWdnCyL/combate.png" group-title="SPORTS🏅" , COMBATE 🇧🇷
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=889b91abb7942cd810c150778d1778b2:e19efedc6f74283919dfc4a8c0728e76
+https://a12aivottepl-a.akamaihd.net/gru-nitro/live/clients/dash/enc/eewnsmfqo7/out/v1/c83232eb75d440beb30d6a1fb6705ace/cenc.mpd?amznDtid=AOAGZA014O5RE&amznPN=xp&amznPV=ATVWebPlayerSDK-1.0.238964.0
 
 
 #EXTINF:-1 tvg-id="ČT sport HD.cz" tvg-logo="https://i.ibb.co.com/vL0VSmb/ctsport.png" group-title="SPORTS🏅", ČT Sport 🇸🇰
@@ -938,6 +949,11 @@ https://ac-003.live.p7s1video.net/4a37da02/t_003/dazn-rise-hd/cenc-default.mpd
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/svK2qmG5/genericsports.png" group-title="SPORTS🏅" , DD SPORTS
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 
+#EXTINF:-1  tvg-logo="https://i.ibb.co.com/gMDzj3Ky/dportsar.png" group-title="SPORTS🏅", DSPORTS 🇺🇾
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d07dd2d8456e3b59acf9ae00379b8bfa:5d75d58fac3ba91e20a024b268ac964f
+https://099ed2f3014c41e78f3c7bc29b21bc11.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1062/1062_DIRECTV_SPORTS_URU_DASH/manifest.mpd
 
 
 #EXTINF:-1  tvg-logo="https://i.ibb.co.com/gMDzj3Ky/dportsar.png" group-title="SPORTS🏅", DSPORTS SD
@@ -1073,6 +1089,31 @@ https://vcdn.mn10.entel.bo/Content/DASH/Live/Channel(b30aa51e-97fa-4354-bb38-871
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=98ea1e32227adcd3618baac2bbf36814:72a03a09d33e412f14a9bfa4ef24b542
 https://vcdn.mn10.entel.bo/Content/DASH/Live/Channel(5ab5db84-2235-4c10-9066-be9bc2ee087a)/master.mpd
+
+#EXTINF:-1 tvg-id="ESPN" tvg-logo="https://i.ibb.co.com/GvptYtb/espn1cl.png" group-title="SPORTS🏅", ESPN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=64298075107c9dba8cef67bff7e76e2e:087d3e03b2e5647230078b6dcf078a11
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd
+
+#EXTINF:-1 tvg-id="ESPN 2" tvg-logo="https://i.ibb.co.com/K0XRbdr/espn2cl.png" group-title="SPORTS🏅", ESPN 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=731a161cdc4d5bf700c2e1fb13ec20ff:bdd7d36590f448c9874e439937a14a56
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn2_hd/dash/viya_espn2_hd.mpd
+
+#EXTINF:-1 tvg-id="ESPN 2" tvg-logo="https://i.ibb.co.com/K0XRbdr/espn2cl.png" group-title="SPORTS🏅", ESPN 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2a5251b6550f9221501ac1592af10f3e:857845c154c798b842e950030718e371
+https://vi-cache02.atnicdn.com/live/edsche/espn2_hd/dash/espn2_hd.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="SPORTS🏅", FOX Deportes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1f95e7f0f0a8be5200fbdffccefd6a89:898f97dac5b824e6fe5c33fc4727ca61
+https://vi-cache02.atnicdn.com/live/edsche/fox_deportes_hd/dash/fox_deportes_hd.mpd
+
 
 #EXTINF:-1  tvg-logo="https://i.ibb.co.com/9c6LmLW/eurosp.png" group-title="SPORTS🏅",Eurosport HD 🇹🇭
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -2590,6 +2631,13 @@ https://live.corusdigitaldev.com/groupa/live/c0ebcb53-b9fa-4359-830b-714eb459c6d
 #KODIPROP:inputstream.adaptive.license_key=a7724b7ca2604c33bb2e963a0319968a:6f97e3e2eb2bade626e0281ec01d3675
 https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_historyhd.mpd
 
+#EXTINF:-1 tvg-name="HISTORY" tvg-logo="https://i.ibb.co.com/B3YLxSh/history.png" group-title="KNOWLEDGE⏳", HISTORY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=82b7ffbafaac338cb606c198806ac934:da6c8d72bb9a2d8decc99dbedee7aba2
+https://a120live-pv-ta-amazon.akamaized.net/gru-nitro/playback/m/0e8cmyyged/0e8cmyyged/cenc.mpd
+
+
 #EXTINF:-1 tvg-id="History HD.sk" tvg-logo="https://i.ibb.co.com/B3YLxSh/history.png" group-title="KNOWLEDGE⏳", HISTORY 🇺🇸 🇸🇰
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://webtv.sk/tv/
@@ -2605,6 +2653,13 @@ https://dash2.antik.sk/stream/nvidia_history/playlist_cenc.mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://drm.antik.sk/widevine/key
 https://dash2.antik.sk/stream/hisi_h2/playlist_cbcs.mpd
+
+#EXTINF:-1 tvg-name="HISTORY" tvg-logo="https://i.ibb.co.com/B3YLxSh/history.png" group-title="KNOWLEDGE⏳", HISTORY 2 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14f9960a5a22ece0acea51e6a4fe1108:d176021b401d41d5b57afee36596e9c4
+https://a120live-pv-ta-amazon.akamaized.net/gru-nitro/playback/m/llztnswllw/llztnswllw/cenc.mpd
+
 
 #EXTINF:-1 tvg-id="Historia"  tvg-logo="https://i.ibb.co.com/LdMJYtQ/historia.png" group-title="KNOWLEDGE⏳", HISTORIA 🇺🇸 🇪🇸 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -2958,12 +3013,12 @@ https://d1vckova5fh9mt.cloudfront.net/out/v1/17c724036c5f4615bd0b8093126b5c44/in
 #KODIPROP:inputstream.adaptive.license_key=f0e3ab943318471abc8b47027f384f5a:13802a79b19cc3485d2257165a7ef62a
 https://qp-pldt-live-grp-12-prod.akamaized.net/out/u/hgtv_hd1.mpd
 
-#EXTINF:-1 tvg-id="Lifetime.id"  tvg-logo="https://i.ibb.co.com/gT4gbL9/lifetime.png" group-title="LIFESTYLE🎉", LIFETIME 🇺🇸
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="Lifetime.id"  tvg-logo="https://i.ibb.co.com/gT4gbL9/lifetime.png" group-title="LIFESTYLE🎉", LIFETIME
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59de57168ce94a96bed1606f10c65f67:459fdec6262975e03adc82d62b749f44
-https://fta1-cdn-flr.visionplus.id/out/v1/1880fc1b32d3449196e80345f6cd5918/index.mpd
+#KODIPROP:inputstream.adaptive.license_key=684e2e2fd4abfc813baab5436edebb4b:24afc24da42cdf0d617ce2aecd7180db
+https://a120live-pv-ta-amazon.akamaized.net/gru-nitro/playback/m/jrurmdieyb/jrurmdieyb/cenc.mpd
+
 
 #EXTINF:-1 tvg-id="Lifetime.id"  tvg-logo="https://i.ibb.co.com/gT4gbL9/lifetime.png" group-title="LIFESTYLE🎉", LIFETIME 🇺🇸 🇵🇭
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -4412,6 +4467,19 @@ https://wp5-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09318/st
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=429bcf031bbf3146a67f3f583e4c4355:d1b92aba5a38a518c8b8a1fd2bca4398
 https://simplitv-live.mdn.ors.at/live/eds/orf_1_hd-1/dash4h/orf_1_hd-1.mpd
+
+#EXTINF:-1 group-title="Europe🌍" tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png",Orf 1 🇦🇹
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e992682c707e3c929820f73bd59f51d9:6360546c152ee8ba7384fe98d389f251
+https://wp6-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09036/stb-dash-hdready-avc/SV09036.mpd
+
+#EXTINF:-1 group-title="Europe🌍" tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png",Orf 2 🇦🇹
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c76e01bc71a132e7978b8546aa8d2d81:c43457ca6838849d659dc4e677c5381f
+https://wp5-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09037/stb-dash-hdready-avc/SV09037.mpd
+
 
 #EXTINF:-1 group-title="Europe🌍" tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png", HRT1 🇧🇦
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
